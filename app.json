@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "SafePrint",
+    "slug": "safeprint-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F6F4FF"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F4FF"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
